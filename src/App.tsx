@@ -8,16 +8,22 @@ const App = () => (
 
     <ProfileCard
       name="Ahmed Habashi"
-      role="Flutter Developer" />
+      role="Flutter Developer"
+      age={24}
+    />
 
     <ProfileCard
-      name="Mohamed Adel"
-      role="React Developer" />
+      name="Osama Mohamed"
+      role="React Developer"
+      age={23}
+    />
 
     <ProfileCard
-      name="Omar Ali"
-      role="UI/UX Designer" />
+      name="Ahmed Khamis"
+      role="UI/UX Designer"
+      age={23}
+    />
   </div>
-)
+);
 
 export default App;
