@@ -1,0 +1,18 @@
+.profile-card {
+  width: 280px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-card h2 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.profile-card p {
+  color: #777;
+  font-size: 15px;
+}

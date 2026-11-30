@@ -1,0 +1,16 @@
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-color: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #222;
+}
+
+.app .profile-card {
+  margin: 15px auto;
+}
